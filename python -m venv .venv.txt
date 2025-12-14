@@ -1,0 +1,15 @@
+python -m venv .venv
+. .venv\Scripts\Activate.ps1
+$env:PORT="8000"
+$env:PKL_PATH="outputs\inference_pipeline.pkl"
+$env:MONGO_URI="mongodb://localhost:27017/BAPROJECT"
+Remove-Item Env:\USE_DUMMY -ErrorAction SilentlyContinue  # ensure dummy is OFF
+python app.py
+
+
+python inference_pipeline_def.py
+
+cd "C:\College\7th Sem\BA Project\Backend"
+
+. .venv\Scripts\Activate.ps1
+pip install -r requirements.txt

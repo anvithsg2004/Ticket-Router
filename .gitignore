@@ -1,0 +1,22 @@
+# Ignore Virtual Environment (Crucial!)
+.venv/
+venv/
+env/
+__pycache__/
+*.pyc
+
+# Ignore Large Model Files & Outputs
+Backend/outputs/
+*.pkl
+*.bin
+*.dll
+*.lib
+*.exe
+
+# Ignore Large Data Files
+EDA/*.csv
+EDA/*.xlsx
+
+# Ignore IDE settings
+.vscode/
+.idea/

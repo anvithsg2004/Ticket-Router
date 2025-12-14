@@ -1,0 +1,9 @@
+flask
+flask-cors
+pymongo
+joblib
+numpy
+pandas
+transformers
+torch
+sentencepiece
